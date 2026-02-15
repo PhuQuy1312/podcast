@@ -1,0 +1,7 @@
+{
+  "name": "make podcast by script",
+  "description": "A high-fidelity English conversation generator that transforms scripts into realistic multi-speaker audio using Gemini's advanced TTS models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
